@@ -5,7 +5,7 @@ langgraph-checkpoint-sqlite>=2.0.0
 langsmith>=0.1.100
 
 # ── LLM client (OpenAI-compatible, used against local GPT-oss-20B) ──────────
-openai>=1.40.0
+openai>=2.39.0
 tenacity>=8.4.0
 
 # ── Embeddings (in-process) ──────────────────────────────────────────────────
