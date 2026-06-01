@@ -44,4 +44,4 @@ openpyxl>=3.1.2  # optional: for Excel ingest fallback
 # ── Dev / test ───────────────────────────────────────────────────────────────
 pytest>=8.0.0
 pytest-asyncio>=0.23.0
-pytest-cov>=5.0.0
+pytest-cov>=7.1.0
